@@ -70,6 +70,7 @@ The following links are the steam store pages for the TrackMania games.
 - [Liquipedia](https://liquipedia.net/trackmania/Main_Page) - Actively updated wiki for happenings in the game, competition results, teams, player transfers etc.
 - [Evo Wiki](https://evotm.com/wiki) - Various kinds of information and tutorials about the games.
 - [Mania Tech Wiki](https://wiki.xaseco.org/wiki/Main_Page) - Dive deep into the inner workings and technical parts of the game. Learn how to make sense of GBX files.
+- [trackmania.wiki](https://www.trackmania.wiki/) - Community wiki about every TrackMania game: players, records, competitions, game mechanics and tools.
 
 ## Competitions & Events
 - [Competitive Guide To TrackMania](https://steamcommunity.com/sharedfiles/filedetails/?id=251608621) - Comprehensive guide to getting started with competitions in TrackMania.
@@ -221,6 +222,8 @@ These are the steam workshop pages of each TrackMania² title, containing tracks
 - [TMTelemetry](https://github.com/Electron-x/TMTelemetry) - A tool for Microsoft Windows that displays real-time telemetry data from the TrackMania racing game.
 - [OpenPlanet](https://openplanet.nl/)
 - [GBX.NET Explorer](https://gbxexplorer.net/) - An online tool to inspect GBX files.
+- [ForeverTAS](https://skycrafter-dev.github.io/ForeverTAS/) - TAS tool for TMNF/TMUF: bruteforce searches on the CPU and on NVIDIA and AMD graphics cards, with the game's exact physics.
+- [ForeverValidator](https://skycrafter-dev.github.io/ForeverValidator/) - Validates TMNF/TMUF replays outside the game with a bit-exact rebuild of the physics; also a C++ library.
 
 ## Other
 - [TM Ladder](http://en.tm-ladder.com/)

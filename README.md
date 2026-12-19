@@ -74,6 +74,9 @@ The following links are the steam store pages for the TrackMania games.
 ## Competitions & Events
 - [Competitive Guide To TrackMania](https://steamcommunity.com/sharedfiles/filedetails/?id=251608621) - Comprehensive guide to getting started with competitions in TrackMania.
 ### Websites
+- [COTD Live Qualifying](https://cotd.esvalirion.tech/) - Follow live Cup of the Day qualifying times for your club or Discord server.
+- [COTD Stats](https://cotd.esvalirion.tech/stats/) - Look up a player's Cup of the Day divisions, results and progress over time.
+- [Ditchfest](https://df.esvalirion.tech/) - Browse maps from the Ditchfest mapping event and create custom signs.
 - [TM Masters](http://www.tm-masters.com/) - Home of popular competitions like the True Talent Cup.
 - [TM Live](https://trackmania.mania-actu.com/) - Live standings of current competitions.
 - [ManiaCalendar](https://maniacalendar.com/) - Events and competitions occuring in the game.
@@ -119,6 +122,7 @@ The following links are the steam store pages for the TrackMania games.
 - [TrackMania Exchange (TMX)](https://tmnforever.tm-exchange.com/) - For TrackMania Nations Forever tracks.
 - [Item Exchange](https://item.mania-exchange.com/) - Blocks and items for tracks.
 ### Car Skins
+- [CarSkin](https://carskin.esvalirion.tech/editor/) - Paint Trackmania 2020 skins in 3D in your browser and export them as game-ready ZIP files.
 - [Carpark](http://www.trackmania-carpark.com/) - TMNF/TrackMania² skins.
 - [Maniapark](http://www.maniapark.com/) - TrackMania² skins.
 - [TM Southmoon](http://trackmania.southmoon.net/cars/) - TM original, sunrise, ESWC skins.
@@ -204,6 +208,9 @@ These are the steam workshop pages of each TrackMania² title, containing tracks
 - [Scrim TrackMania](https://discord.gg/54RwBM5)
 
 ## Tools
+- [Campaign Bot](https://bot.esvalirion.tech/) - Track the top three times on each club campaign map and post record changes to Discord.
+- [Line Compare](https://lines.esvalirion.tech/) - Compare two racing lines from above and see where one run loses time.
+- [Map Checker](https://mapchecker.esvalirion.tech/) - Inspect external resources and embedded files in a Trackmania map and preview images, audio and video.
 - [GbxDump](https://wiki.xaseco.org/wiki/GbxDump) - Windows tool to dump GBX header.
 - [TMUnlimiter](https://tmnforever.tm-exchange.com/main.aspx?action=threadshow&id=6517627)
 - [TrackMania Disassembler](http://micolous.id.au/pages/disasm.html)

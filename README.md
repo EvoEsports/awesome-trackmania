@@ -104,7 +104,6 @@ The following links are the steam store pages for the TrackMania games.
 - [AdminServ](https://github.com/Chris92de/AdminServ) - Web interface for administrating your servers.
 - [AdminServ-Neo](https://gitlab.com/Chris92de/AdminServ-Neo/) - Rewrite of AdminServ. Only for ManiaPlanet titles.
 ### Controllers
-- [PepePlanet](https://github.com/Esvalirion/pepeplanet) - Trackmania 2020 dedicated server controller built with Node.js and MySQL.
 - [UASECO](https://www.uaseco.org/) - The controller for Modescript Gamemodes at Trackmania².
 - [EvoSC](https://github.com/EvoTM/EvoSC) - A modern servercontroller for Trackmania² running on PHP/7.2 or newer.
 - [XASECO](https://www.xaseco.org/) - Server controller for both TMNU/TMNF and TrackMania².
@@ -210,7 +209,6 @@ These are the steam workshop pages of each TrackMania² title, containing tracks
 
 ## Tools
 - [Campaign Bot](https://bot.esvalirion.tech/) - Track the top three times on each club campaign map and post record changes to Discord.
-- [Ditchfest for Openplanet](https://openplanet.dev/plugin/ditchfest) - Play random Ditchfest maps, join the event room and see its live map queue.
 - [Line Compare](https://lines.esvalirion.tech/) - Compare two racing lines from above and see where one run loses time.
 - [Map Checker](https://mapchecker.esvalirion.tech/) - Inspect external resources and embedded files in a Trackmania map and preview images, audio and video.
 - [GbxDump](https://wiki.xaseco.org/wiki/GbxDump) - Windows tool to dump GBX header.
